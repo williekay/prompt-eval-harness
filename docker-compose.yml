@@ -1,0 +1,12 @@
+services:
+  prompt-eval-harness:
+    build: .
+    image: prompt-eval-harness:local
+    environment:
+      PEH_DATABASE_PATH: "/data/prompt-eval.db"
+      PEH_LOG_LEVEL: "INFO"
+    volumes:
+      - app-data:/data
+
+volumes:
+  app-data:

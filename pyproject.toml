@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "prompt-eval-harness"
-version = "0.1.0"
+version = "0.2.0"
 description = "Offline prompt evaluation harness with deterministic fake model and pluggable scorers"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -14,3 +14,6 @@ dependencies = []
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[project.scripts]
+prompt-eval-harness = "prompt_eval_harness.cli:main"
