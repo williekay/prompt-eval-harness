@@ -154,3 +154,5 @@ and 3.12, runs the demo, and greps for common credential shapes.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+Docker build and run verified Dec 29, 2026: image `williekay/prompt-eval-harness:local` built from this Dockerfile and the container default demo command exited 0.

@@ -8,5 +8,6 @@ COPY src ./src
 COPY scripts ./scripts
 
 RUN useradd --create-home appuser && mkdir -p /data && chown appuser /data
+RUN chmod -R a+rX /app
 USER appuser
 CMD ["python", "-m", "prompt_eval_harness", "demo"]
